@@ -1,5 +1,19 @@
 # Tag Trail
 
+<a href="docs/tag-trail-video.mp4"><img src="docs/tag-trail-video.jpg" width="420" alt="Watch the video: a system you could not trace becomes one you can"></a>
+
+**[Watch the video](docs/tag-trail-video.mp4)** (2 minutes, with sound)
+
+**This repository is the simple version, and it is free.** You bring an Excel list that already has tags; it makes a
+QR label for every tag, a job board for the phone, history, defects and a shift handover.
+
+**The video shows the full version, which is not in this repository:** blank QR codes stuck on new work, filled in at
+the first scan and bound to the equipment, with before and after photos, own-entries-only editing, reports that build
+themselves and a draft list for the next shutdown. If you need it, write to me on LinkedIn and we will set it up for
+you: [Tural Ahmedzade](https://www.linkedin.com/in/tural-ahmedzade). All data in the video is invented.
+
+---
+
 **Scan the tag, see the whole story.** Turn a shutdown work list into a phone board with a QR label for every equipment.
 
 *Part of Shutdown Sensei: small open tools that turn the noise of plant shutdowns, turnarounds and
