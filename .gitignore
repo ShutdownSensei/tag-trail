@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+node_modules/
+package-lock.json
+package.json
+# keep real boards, entries and labels out of the repository
+*.xlsx
+!examples/*.xlsx
+entries*.json
+/index.html
+/labels*
+*.zip
+private/
