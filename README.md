@@ -22,9 +22,10 @@ maintenance work into something a planner can use.*
 ![The board, an equipment page and the shift handover](docs/screens.png)
 
 "What happened to this pump two months ago, and who looked at it?" The answer is usually in someone's memory or an
-old paper log. Tag Trail is a [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)
-that takes the Excel list you already have and gives every tag its own page. Print the labels, scan one with a phone
-camera, and see its work steps, open defects, readings and history. What people enter goes back into your Excel.
+old paper log. Tag Trail is a skill in the open [Agent Skills](https://agentskills.io) format, for Claude and other
+assistants that read it. It takes the Excel list you already have and gives every tag its own page. Print the labels,
+scan one with a phone camera, and see its work steps, open defects, readings and history. What people enter goes back
+into your Excel.
 
 ## What you get
 
@@ -57,12 +58,27 @@ python3 scripts/tag_trail.py import examples/sample_scope_list.xlsx -o board.xls
 python3 scripts/tag_trail.py check board.xlsx
 ```
 
-## Install as a Claude skill
+## Install
+
+The folder is an ordinary skill: a `SKILL.md` with its scripts. The scripts need Python 3.9+, `openpyxl` and `segno`.
+
+**Claude**
 
 - **Claude Code:** copy the `tag-trail` folder to `~/.claude/skills/` (or your project's `.claude/skills/`).
 - **Claude apps:** zip the `tag-trail` folder and upload it in the Skills section of Claude's settings.
 
-Then give Claude your scope list and say, for example, "make a QR board from this and tell me what is missing".
+**ChatGPT desktop app and Codex**
+
+- Copy the `tag-trail` folder to `~/.agents/skills/` on your computer, or to `.agents/skills/` in your project.
+- Type `@` in the ChatGPT desktop app or `$` in Codex, and pick `tag-trail`.
+- ChatGPT on the web and on a phone takes skills inside plugins, and this repository has no plugin yet.
+  See [OpenAI's guide](https://learn.chatgpt.com/docs/build-skills) for the current options.
+
+**Not tested in ChatGPT or Codex yet.** The plan check, the board, the QR labels and the merge into Excel are plain
+Python scripts, so they don't depend on the assistant. Gathering entries from several phones in one place is ready only
+on a claude.ai page. If you try it elsewhere, please open an issue and say how it went.
+
+Then give the assistant your scope list and say, for example, "make a QR board from this and tell me what is missing".
 
 ## Commands
 
@@ -100,7 +116,7 @@ one to a public repository, and don't publish one on a public address.
 
 ## About Shutdown Sensei
 
-Shutdown Sensei is a set of open Claude skills written by a turnaround planning engineer. Each one takes a messy input
+Shutdown Sensei is a set of open agent skills written by a turnaround planning engineer. Each one takes a messy input
 from site work and gives back something structured. They share the method only: no company data is included.
 
 ## Need the full version?
